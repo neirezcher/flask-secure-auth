@@ -1,0 +1,71 @@
+# --------------------------------------
+# Python / Flask .gitignore
+# --------------------------------------
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Flask / environment configs
+instance/
+*.env
+.env.*
+.envrc
+*.pyenv
+*.secrets
+
+# SQLite database
+*.db
+*.sqlite3
+
+# Flask logs & runtime
+*.log
+flask_session/
+*.pid
+
+# IDEs & editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Unit test / coverage
+.coverage
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.cache/
+
+# Jupyter notebooks checkpoints (if used)
+.ipynb_checkpoints/
+
+# Migrations (if you use Flask-Migrate)
+migrations/
+
+# Reports & uploads
+uploads/
+reports/
+
+# Dependencies
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+
